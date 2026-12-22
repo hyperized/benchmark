@@ -60,14 +60,14 @@ class Hashing implements BenchmarkModuleInterface
         // bcrypt
         $start = \microtime(true);
         for ($i = 0; $i < $passwordCount; $i++) {
-            \password_hash('benchmark', PASSWORD_BCRYPT, ['cost' => 10]);
+            $hash = \password_hash('benchmark', PASSWORD_BCRYPT, ['cost' => 10]);
         }
         $passwordTimes['bcrypt'] = \microtime(true) - $start;
 
         // argon2id
         $start = \microtime(true);
         for ($i = 0; $i < $passwordCount; $i++) {
-            \password_hash('benchmark', PASSWORD_ARGON2ID);
+            $hash = \password_hash('benchmark', PASSWORD_ARGON2ID);
         }
         $passwordTimes['argon2id'] = \microtime(true) - $start;
 
