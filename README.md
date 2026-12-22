@@ -35,7 +35,7 @@ All modules can be individually enabled/disabled and configured in `config/confi
 
 ## Requirements
 
-- PHP >= 8.4
+- PHP ^8.4 (8.4 to 8.6 are tested in CI)
 - ext-mysqli (for MySQL benchmarks, optional)
 
 ## Installation
