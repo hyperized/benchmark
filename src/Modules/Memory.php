@@ -55,7 +55,7 @@ class Memory implements BenchmarkModuleInterface
 
         $this->benchmark('Array Map', $count, $times, $peaks, function (int $count): void {
             $arr = \range(0, $count - 1);
-            \array_map(static fn(int $v): int => $v * 2, $arr);
+            $doubled = \array_map(static fn(int $v): int => $v * 2, $arr);
         });
 
         $this->benchmark('Array Merge', $count, $times, $peaks, function (int $count): void {
